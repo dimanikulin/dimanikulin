@@ -45,6 +45,8 @@ I am fluent in three **languages**: Ukrainian, English, Russian. **Visas**: USA,
 
 I have several scientific [publications](./MySciencePublications.md), other [publications](./publications/README.md) and numerous [LinkedIn posts](./MyLinkedInPosts.md).
 
+I was a trainer for several tech programs - GitHub Copilot for C++, GitHub Copilot for Python/Java and Advanced GitHub Copilot.
+
 Please see [this link](https://github.com/dimanikulin/dimanikulin/blob/main/MyEducation.md) for details regarding education, cources, certificates etc.
 
 <div>
