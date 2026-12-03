@@ -52,6 +52,7 @@ Generally I have about 20 certificates and please find my certificates here:
 |20|GlobalLogic|[Pair Programming With Copilot](./Images/CertGLPairProgrammingWithCopilot.jpg)            | | |
 |21|<img src="https://img.shields.io/badge/Microsoft-0056D2?style=for-the-badge&logo=Microsoft&logoColor=white"/> | [GitHub Copilot](./Images/certCopilot.png)                                                | 18/02/2026/ Expired 19/02/2028 | [91FA9E92F0F746D1](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/?practice-assessment-type=certification)|
 |22|<img src="https://img.shields.io/badge/Microsoft-0056D2?style=for-the-badge&logo=Microsoft&logoColor=white"/> | [Azure Fundamentals](./Images/certAzureFundamentals.png)                                    | 20/04/2026/ Expired 21/04/2028 | [FFCB7923FA6C55B6](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification)|
+|23|<img src="https://img.shields.io/badge/Microsoft-0056D2?style=for-the-badge&logo=Microsoft&logoColor=white"/> |[Azure AI Fundamentals](./Images/certAzureAIFundamentals.jpeg)                                    | 11/11/2026/ Expired 10/11/2028 |[497BB4A1A2A96F5F](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/?wt.mc_id=certposter_poster_wwl)|
 
 
 # Cources
