@@ -47,7 +47,7 @@ I have several scientific [publications](./MySciencePublications.md), other [pub
 
 I was a trainer for several tech programs - GitHub Copilot for C++, GitHub Copilot for Python/Java and Advanced GitHub Copilot.
 
-Please see [this link](https://github.com/dimanikulin/dimanikulin/blob/main/MyEducation.md) for details regarding education, cources, certificates etc.
+Please see [this link](./MyEducation.md) for details regarding education, cources, certificates etc.
 
 <div>
 <!--img alt="Awards" src="https://github-readme-stats.vercel.app/api/gist?id=67fd1012dd1c668aeb6c88ba98ffc7af"/>
