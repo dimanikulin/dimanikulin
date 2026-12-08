@@ -6,3 +6,5 @@
 |Detecting Architectural Gaps with Automation|09/06/2023|[Globallogic Insights](https://www.globallogic.com/insights/white-papers/detecting-architectural-gaps-with-automation/)| |
 |Exploring the World of Multimedia Information Retrieval Systems| 27/01/2023 | [LinkedIn](https://www.linkedin.com/posts/dimanikulin_activity-7024663781666349057-Hw3_/?utm_source=share&utm_medium=member_desktop) | |
 |Exploring the World of Multimedia Information Retrieval Systems| 20/02/2023 | [dou.eu](https://dou.eu/community/posts/what-are-multimedia-information-retrieval-systems) | |
+
+No ORCID is obtained.
