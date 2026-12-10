@@ -32,6 +32,15 @@ My Experience
 |Railway Institute, Donetsk|1998-04/2007   |SW Dev   |Testing knowledge systems|<img src="https://img.shields.io/badge/Windows_XP-003399?style=for-the-badge&logo=windows-xp&logoColor=white"/> Win NT; 2000 |<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/> Pascal; XML; HTML; Jscript| | VCL; WinAPI; MFC; STL; Xerces; log4cpp | ActiveX; IPC; Doxygen|
 |Trubnikov Enterpr, Donetsk|1999-2005      |IT       |  |<img src="https://img.shields.io/badge/Windows_95-008080?style=for-the-badge&logo=windows-95&logoColor=white"/> MS DOS; NTTSE4.0, 2000 server|Visual Basic |<img src="https://img.shields.io/badge/Microsoft_Access-A4373A?style=for-the-badge&logo=microsoft-access&logoColor=white"/>| |Active Directory|
 
+
+# Lead/Architect Working Experience
+|Company, Place            |Duration       |Role     |Project Description   | Lead team size by me | Project size | Methodologies | Comments                               |
+|--------------------------|---------------|---------|--------------------  |--------------------- |--------------|---------------|:--------------------------------------:|
+|GlobalLogic, Kyiv         |03/2026-Present time|Solution Architect| Cloud application to automate the test process of electric materials | N/A | 8 | Scrum, Waterfall |  |
+|GlobalLogic, Kyiv         |12/2025-03/2026|Solution Architect| Mobile applications for field workers to make their work safer| N/A | 7 | Waterfall |  |
+|GlobalLogic, Kyiv         |03/2024-01/2026|Tech Lead|Wireless communication| N/A | 12 | Scrum | |
+|GlobalLogic, Kyiv         |05/2018-04/2025|Tech Lead, Development Manager |Huge medical product  | 7-10 | 115 | Scrum, Scaled Agile Framework 5, Waterfall |  |
+
 # Skills
 
 **Collaboration & Ticketing:** <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white"/>
