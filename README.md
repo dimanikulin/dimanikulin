@@ -11,7 +11,7 @@
 
 ---
 
-My [name](https://github.com/dimanikulin/dimanikulin/blob/main/MyBio_en.md) is **Dmytro [Nikulin](https://github.com/dimanikulin/dimanikulin/blob/main/HistorySecondName_ru.md)** and I have **25** of years of experience as a Software Developer/Lead/Architect.
+My [name](https://github.com/dimanikulin/dimanikulin/blob/main/MyBio_en.md) is **Dmytro [Nikulin](https://github.com/dimanikulin/dimanikulin/blob/main/HistorySecondName_ru.md)** and I have **25** of years of experience as a Software Developer/Lead/Architect.  Experienced in leading *software development teams* of 7–10 engineers under **Agile** and **Waterfall** methodologies, with managerial responsibility for up to 30 software developers. Additionally, have approximately three years of experience working as a **Software Architect** in both full-time and part-time capacities.
 
 **Domains** - Billing systems, Embedded systems, Media, Healthcare,Communication, Geoinformatics, Railways, Technologies
 
